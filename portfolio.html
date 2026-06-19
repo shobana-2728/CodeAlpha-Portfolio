@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+nav{
+    text-align:center;
+    padding:15px;
+    background:rgba(0,0,0,0.3);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(8px);
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.skills span{
+    display:inline-block;
+    background:white;
+    color:#1e3a8a;
+    padding:8px 15px;
+    margin:5px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.project{
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shobana</h1>
+    <p>B.Tech Information Technology Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech Information Technology student with an interest in
+            web development, programming and software technologies.
+            I enjoy learning new skills and building practical projects.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>Web Development</span>
+            <span>Python</span>
+            <span>GitHub</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Calculator Project</h3>
+            <p>Developed a responsive calculator using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Created a personal portfolio website to showcase skills and projects.</p>
+        </div>
+
+        <div class="project">
+            <h3>Image Gallery</h3>
+            <p>Designed a responsive image gallery with modern layout and hover effects.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+
+        <p>Email : shobartk@gmail.com</p>
+        <p>Location : Tamil Nadu, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Portfolio Website</p>
+</footer>
+
+</body>
+</html>
